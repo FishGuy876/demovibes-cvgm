@@ -1,3 +1,5 @@
+This is the old Legacy demovibes-cvgm source code branch, and it will no longer be updated. Kept here for forever generations to look over!
+
 What Is This?
 =============
 
